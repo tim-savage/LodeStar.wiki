@@ -2,6 +2,7 @@ Welcome to the LodeStar wiki!
 
 The following pages have detailed instructions for each command.
 
+| command | description |
 | --- | --- |
 | /lodestar reload | Reloads the configuration without needing to restart the server. |
 | /lodestar status | Displays configuration settings. |
