@@ -1,7 +1,3 @@
-`/lodestar give <player> [quantity] [material][:data] [destination_name]`
-
-Note: If the configuration option 'default-material-only' is true, the give command will ignore the material:data if given, so the effective usage becomes this:
-
 `/lodestar give <player> [quantity] [destination_name]`
 
 The give command is used to place a LodeStar item directly into a player's inventory. The command has many incantations. The simplest takes just a player name:
