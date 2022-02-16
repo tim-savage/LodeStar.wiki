@@ -4,6 +4,6 @@ Creates a LodeStar destination at the issuing players current location with the 
 
 Overwriting an existing destination requires the lodestar.set.overwrite permission, which is also given with the lodestar.admin node. 
 
-Required permission:
+Required permission:<br>
 `lodestar.set` (child node of `lodestar.admin`)<br>
 `lodestar.set.overwrite` (child node of `lodestar.admin`)
