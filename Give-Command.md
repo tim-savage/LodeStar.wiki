@@ -1,4 +1,4 @@
-`/lodestar give <player> [quantity] [destination_name]`
+`/lodestar give <player> [quantity] [material] [destination_name]`
 
 The give command is used to place a LodeStar item directly into a player's inventory. The command has many incantations. The simplest takes just a player name:
 
